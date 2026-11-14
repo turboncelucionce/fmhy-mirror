@@ -18,6 +18,7 @@ import {
 import { generateFeed, generateImages, generateMeta } from './hooks'
 import { defs, emojiRender, movePlugin } from './markdown/emoji'
 import { headersPlugin } from './markdown/headers'
+import { localLinksPlugin } from './markdown/localLinks'
 import { toggleStarredPlugin } from './markdown/toggleStarred'
 import { transformsPlugin } from './transformer'
 import { replaceNoteLink } from './utils/markdown'
@@ -44,6 +45,7 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#7bc5e4' }],
     ['meta', { name: 'og:type', content: 'website' }],
     ['meta', { name: 'og:locale', content: 'en' }],
+    // ['meta', { 'http-equiv': 'onion-location', content: 'http://fnp47tywqhwygfkkik3dkgreocdbevjslzs6fw4zbotomcbqeuyahjqd.onion' }],
     ['link', { rel: 'icon', href: '/fmhy.ico' }],
     [
       'link',
@@ -281,6 +283,7 @@ export default defineConfig({
     config(md) {
       md.use(emojiRender)
       md.use(toggleStarredPlugin)
+      md.use(localLinksPlugin, baseUrl)
       meta.build.api && md.use(headersPlugin)
       replaceNoteLink(md)
     }
