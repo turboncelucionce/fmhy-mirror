@@ -8,8 +8,8 @@ hero:
   name: Free Media Heck Yeah
   tagline: The largest collection of free stuff on the internet! Unofficial instance, forked from fmhy.net.
   announcement:
-    title: November Updates 🍂
-    link: /posts/nov-2026
+    title: December Updates ❄️
+    link: /posts/dec-2026
   image:
     src: test.png
     alt: FMHY Icon
@@ -25,7 +25,7 @@ hero:
       link: /other/contributing
     - theme: alt
       text: Discord
-      link: https://github.com/fmhy/FMHY/wiki/FMHY-Discord
+      link: /other/discord
 
 features:
   - title: Adblocking / Privacy

@@ -483,7 +483,7 @@ const resetFeedback = () => {
             our
             <a
               class="text-primary text-underline font-semibold"
-              href="https://github.com/fmhy/FMHY/wiki/FMHY-Discord"
+              href="/other/discord"
             >
               Discord.
             </a>
@@ -578,6 +578,7 @@ const resetFeedback = () => {
 }
 
 .heading {
+  margin-top: 0;
   font-size: 1.2rem;
   font-weight: 700;
 }
