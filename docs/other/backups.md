@@ -8,7 +8,7 @@ Official website, mirrors, GitHub, markdown, and a selfhosting guide.
 * [GitHub Source](https://github.com/fmhy/edit) - Official GitHub Source Repo
 * [Selfhosting Guide](https://fmhy.net/other/selfhosting) - Run FMHY Locally
 * [Markdown Files](https://github.com/fmhy/FMHYedit/archive/refs/heads/main.zip) - Raw .zip Archive
-* [Markdown Page](https://fmhy.net/single-page.md) (Mirrors: [2](https://api.fmhy.net/single-page) / [3](https://fmhyapi.wispy.qzz.io/single-page)) - Entire Markdown on Single Page
+* [Markdown Page](https://fmhy.net/single-page.md) (Mirrors: [2](https://api.fmhy.net/single-page) / [3](https://fmhyclone.pages.dev/single-page.md)) - Entire Markdown on Single Page
 
 ***
 
@@ -24,7 +24,7 @@ Verified instances that mirror the official FMHY [repository](https://github.com
 * [fmhy.ou0.cc](https://fmhy.ou0.cc/)
 * [fmhy.jvbf.dev](https://fmhy.jvbf.dev/)
 * [a-fmhy.pages.dev](https://a-fmhy.pages.dev/) / [GitHub](https://github.com/LandWarderer2772/A-FMHY)
-* [fmhy.artistgrid.cx](https://fmhy.artistgrid.cx/) (Mirrors: [2](https://fmhy.artistgrid.pp.ua/)/[4](https://fmhy.flax.rip/)/[5](https://fmhy.monochrome.tf/)/[6](https://fmhy.pp.ua/)/[7](https://fmhy.prigoana.com/)/[8](https://fmhy.prigoana.pp.ua/)/[9](https://fmhy.axinstagram.com/)/[10](https://fmhy.axintsagram.com/)/[11](https://fmhy.axinstagram.world/))
+* [fmhy.artistgrid.cx](https://fmhy.artistgrid.cx/) (Mirrors: [2](https://fmhy.flax.rip/)/[3](https://fmhy.prigoana.com/)/[4](https://fmhy.axinstagram.com/)/[5](https://fmhy.axintsagram.com/)/[6](https://fmhy.axinstagram.world/))
 
 ***
 
@@ -53,4 +53,4 @@ Official mirrors and alternative ways to view FMHY.
 
 ### Backups of this Page
 
-[FMHY.net](https://fmhy.net/other/backups) / [Reddit](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/backups) / [GitHub](https://github.com/nbats/FMHY/wiki/Backups/) / [Rentry](https://rentry.co/FMHYbackups/)
+[FMHY.net](https://fmhy.net/other/backups) / [Reddit](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/backups) / [GitHub](https://github.com/fmhy/FMHY/wiki/Backups) / [Rentry](https://rentry.co/FMHYbackups/)

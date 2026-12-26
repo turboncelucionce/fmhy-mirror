@@ -18,6 +18,7 @@
 * 1337x Tools - [Telegram Bot](https://t.me/search_content_bot) / [IMDb Ratings](https://github.com/kotylo/1337imdb) / [Steam Store Hover](https://greasyfork.org/scripts/533774) / [Display Magnets](https://greasyfork.org/en/scripts/373230) / [Timestamp Fix](https://greasyfork.org/en/scripts/421635)
 * [RARBG Dump](https://rarbgdump.com/) - Video / Audio / Games / Books / Continuation Project
 * [LimeTorrents](https://www.limetorrents.fun/) - Video / Audio / Books
+* [⁠TRK](https://trk.st/) - Video / Audio / Books
 * [rutor.info](https://rutor.is/), [2](https://rutor.info/) - Video / Audio / Books / ROMs / Magazines / Use [Translator](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools/#wiki_.25B7_translators)
 * [UZTracker](https://uztracker.me), [2](https://uztracker.ru/) - Video / Audio / Books / Use [Translator](https://www.reddit.com/r/FREEMEDIAHECKYEAH/wiki/text-tools/#wiki_.25B7_translators)
 * [NNM-Club](https://nnmclub.to/) - Video / Audio
@@ -31,10 +32,10 @@
 * ⭐ **[ExT](https://ext.to/)**, [2](https://search.extto.com/) / [Proxy](https://extranet.torrentbay.st/)
 * ⭐ **[Knaben](https://knaben.org/)**
 * [BT4G](https://bt4gprx.com/)
-* [BTDigg](https://btdig.com/)
 * [FileMood](https://filemood.com/)
+* [BTDigg](https://btdig.com/) - DHT-Based
 * [DaMagNet](https://damag.net/) - DHT-Based
-* [TorrentProject](https://torrentproject.cc/) - DHT-Based
+* [Trove Search](https://trovesearch.org/) - DHT-Based
 * [TorrentQuest](https://torrentquest.com/)
 * [ExtraTorrent](https://extratorrent.st/)
 * [Cleanbay](https://cleanbay.netlify.app/) / [GitHub](https://github.com/Gr3atWh173/cleanbay#contributing)
@@ -123,7 +124,7 @@
 * ⭐ **[Seedr](https://www.seedr.cc/)** - 2GB / [Telegram Bot](https://t.me/TorrentSeedrBot) / [API Wrapper](https://github.com/AnjanaMadu/SeedrAPI)
 * ⭐ **[webtor](https://webtor.io/)** - Unlimited / Download Speed Limited / No Sign-Up / [SDK](https://github.com/webtor-io/embed-sdk-js) / [Self-Host](https://github.com/webtor-io/self-hosted)
 * [Torrent_To_Google_Drive_Downloader](https://colab.research.google.com/github/FKLC/Torrent-To-Google-Drive-Downloader/blob/master/Torrent_To_Google_Drive_Downloader.ipynb) - Google Colab / 15GB
-* [TorrentCheap](https://torrentcheap.com/) - Unlimited
+* [TorrentCheap](https://torrentcheap.com/) - 100GB
 * [⁠SonicBit](https://sonicbit.net/) - 4GB
 
 ***

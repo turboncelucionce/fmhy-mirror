@@ -40,6 +40,7 @@ interface IconLinkSpec {
 
 export const ICON_LINKS: IconLinkSpec[] = [
   { label: 'Discord', iconClass: 'i-carbon:logo-discord' },
+  { label: 'Fluxer', iconClass: 'i-simple-icons:fluxer w-1em h-1em' },
   { label: 'GitHub', iconClass: 'i-carbon:logo-github' },
   { label: 'GitLab', iconClass: 'i-carbon:logo-gitlab', requireSlash: true },
   { label: 'Source Code', iconClass: 'i-gravity-ui:code' },
@@ -173,6 +174,7 @@ export const nav: DefaultTheme.NavItem[] = [
     text: '🛠️ Tools',
     items: [
       { text: '🔎 FMHY Search', link: '/posts/search' },
+      { text: '📱 FMHY Android', link: 'https://github.com/omeg4-dev/fmhy-android' },
       { text: '🚀 Startpage', link: '/startpage' },
       { text: '🇸 SearXNG', link: 'https://searx.fmhy.net/' },
       { text: '🛡️ SafeGuard', link: 'https://github.com/fmhy/FMHY-SafeGuard' },
